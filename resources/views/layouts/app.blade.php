@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'System Zamówień')</title>
 
-    {{-- TYLKO PODSTAWOWY BOOTSTRAP --}}
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body>
@@ -59,10 +58,8 @@
     </div>
 </nav>
 
-{{-- GŁÓWNA TREŚĆ --}}
 <main class="py-4">
     <div class="container">
-        {{-- KOMUNIKATY --}}
         @if(session('success'))
             <div class="alert alert-success">{{ session('success') }}</div>
         @endif
@@ -81,18 +78,15 @@
             </div>
         @endif
 
-        {{-- TYTUŁ STRONY I AKCJE --}}
         <div class="d-flex justify-content-between align-items-center mb-3">
             <h2>@yield('page-title')</h2>
             <div>@yield('page-actions')</div>
         </div>
 
-        {{-- TREŚĆ --}}
         @yield('content')
     </div>
 </main>
 
-{{-- BOOTSTRAP JS --}}
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
